@@ -14,12 +14,14 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Simulation
 |  |
 | ------- |
+| [1929-concatenation-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1929-concatenation-of-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuthuSahana/leetcode_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MuthuSahana/leetcode_practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
+| [1929-concatenation-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
