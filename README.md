@@ -18,6 +18,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Array
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/MuthuSahana/leetcode_practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
 ## Hash Table
 |  |
@@ -27,4 +28,8 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/MuthuSahana/leetcode_practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
