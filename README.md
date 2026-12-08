@@ -10,6 +10,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/MuthuSahana/leetcode_practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1441-build-an-array-with-stack-operations](https://github.com/MuthuSahana/leetcode_practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuthuSahana/leetcode_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
@@ -22,6 +23,7 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MuthuSahana/leetcode_practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/MuthuSahana/leetcode_practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/MuthuSahana/leetcode_practice/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
@@ -60,4 +62,8 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/MuthuSahana/leetcode_practice/tree/master/2256-minimum-average-difference) |
+## Math
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/MuthuSahana/leetcode_practice/tree/master/0150-evaluate-reverse-polish-notation) |
 <!---LeetCode Topics End-->
