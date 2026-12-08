@@ -21,19 +21,26 @@ journey of learning Data Structures and Algorithms in leetcode
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MuthuSahana/leetcode_practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0485-max-consecutive-ones](https://github.com/MuthuSahana/leetcode_practice/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
 | [1470-shuffle-the-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
 ## Sorting
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MuthuSahana/leetcode_practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
