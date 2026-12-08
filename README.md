@@ -30,6 +30,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [1441-build-an-array-with-stack-operations](https://github.com/MuthuSahana/leetcode_practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1929-concatenation-of-array) |
+| [2256-minimum-average-difference](https://github.com/MuthuSahana/leetcode_practice/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -55,4 +56,8 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/MuthuSahana/leetcode_practice/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
