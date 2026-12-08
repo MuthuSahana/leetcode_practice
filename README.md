@@ -22,6 +22,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/MuthuSahana/leetcode_practice/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MuthuSahana/leetcode_practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MuthuSahana/leetcode_practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -36,6 +37,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/MuthuSahana/leetcode_practice/tree/master/0001-two-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
