@@ -23,6 +23,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0485-max-consecutive-ones](https://github.com/MuthuSahana/leetcode_practice/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -30,11 +31,13 @@ journey of learning Data Structures and Algorithms in leetcode
 | ------- |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Sorting
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -43,4 +46,8 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
