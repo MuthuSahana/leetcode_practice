@@ -28,6 +28,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0136-single-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MuthuSahana/leetcode_practice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/MuthuSahana/leetcode_practice/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
@@ -42,6 +43,7 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MuthuSahana/leetcode_practice/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
@@ -50,6 +52,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -62,6 +65,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | ------- |
 | [0136-single-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/0137-single-number-ii) |
+| [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 ## Counting Sort
 |  |
@@ -75,8 +79,13 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MuthuSahana/leetcode_practice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 ## String Matching
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
