@@ -6,6 +6,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## String
 |  |
 | ------- |
+| [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuthuSahana/leetcode_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
@@ -34,6 +35,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [1470-shuffle-the-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1929-concatenation-of-array) |
 | [2256-minimum-average-difference](https://github.com/MuthuSahana/leetcode_practice/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -42,6 +44,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -68,4 +71,8 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MuthuSahana/leetcode_practice/tree/master/0150-evaluate-reverse-polish-notation) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
