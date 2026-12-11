@@ -8,6 +8,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuthuSahana/leetcode_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3983-subsequence-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -93,4 +94,8 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
