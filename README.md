@@ -41,6 +41,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [1441-build-an-array-with-stack-operations](https://github.com/MuthuSahana/leetcode_practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1929-concatenation-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/MuthuSahana/leetcode_practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/MuthuSahana/leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/MuthuSahana/leetcode_practice/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/2295-replace-elements-in-an-array) |
@@ -111,5 +112,14 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/MuthuSahana/leetcode_practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/MuthuSahana/leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/MuthuSahana/leetcode_practice/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/MuthuSahana/leetcode_practice/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
