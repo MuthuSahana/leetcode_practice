@@ -6,6 +6,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## String
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuthuSahana/leetcode_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -96,6 +97,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## String Matching
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 ## Binary Search
 |  |
@@ -104,6 +106,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Two Pointers
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
@@ -122,4 +125,16 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/MuthuSahana/leetcode_practice/tree/master/1992-find-all-groups-of-farmland) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
