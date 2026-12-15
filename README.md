@@ -91,6 +91,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MuthuSahana/leetcode_practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
