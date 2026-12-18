@@ -48,6 +48,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [2256-minimum-average-difference](https://github.com/MuthuSahana/leetcode_practice/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MuthuSahana/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/MuthuSahana/leetcode_practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/MuthuSahana/leetcode_practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -76,6 +77,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MuthuSahana/leetcode_practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/MuthuSahana/leetcode_practice/tree/master/0392-is-subsequence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/MuthuSahana/leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MuthuSahana/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/MuthuSahana/leetcode_practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Bit Manipulation
 |  |
@@ -93,6 +95,7 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/MuthuSahana/leetcode_practice/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MuthuSahana/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Math
 |  |
 | ------- |
@@ -148,4 +151,8 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/MuthuSahana/leetcode_practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MuthuSahana/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
