@@ -1,0 +1,23 @@
+class Solution(object):
+    def minimumCost(self, nums, cost, k):
+        """
+        :type nums: List[int]
+        :type cost: List[int]
+        :type k: int
+        :rtype: int
+        """
+        n=len(nums)
+        prefixNums=[0]*(n+1)
+        prefixCost=[0]*(n+1)
+        for i in range(n):
+            prefixNums[i+1]=prefixNums[i]+nums[i]
+            prefixCost[i+1]=prefixCost[i]+cost[i]
+        dp=[float('inf')]*(n+1)
+        dp[n]=0
+        for i in range(n-1,-1,-1):
+            for j in range(i,n):
+                curr=prefixNums[j+1]*(prefixCost[j+1]-prefixCost[i])
+                curr+=k*(prefixCost[n]-prefixCost[i])
+                curr+=dp[j+1]
+                dp[i]=min(dp[i],curr)
+        return dp[0]        
