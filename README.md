@@ -9,6 +9,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0392-is-subsequence](https://github.com/MuthuSahana/leetcode_practice/tree/master/0392-is-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuthuSahana/leetcode_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3983-subsequence-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
@@ -43,6 +44,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [1441-build-an-array-with-stack-operations](https://github.com/MuthuSahana/leetcode_practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/MuthuSahana/leetcode_practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/MuthuSahana/leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/MuthuSahana/leetcode_practice/tree/master/2256-minimum-average-difference) |
@@ -117,6 +119,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0392-is-subsequence](https://github.com/MuthuSahana/leetcode_practice/tree/master/0392-is-subsequence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
