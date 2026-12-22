@@ -12,6 +12,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/MuthuSahana/leetcode_practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuthuSahana/leetcode_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3983-subsequence-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
@@ -68,6 +69,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2295-replace-elements-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -75,6 +77,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -97,6 +100,7 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -128,6 +132,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Greedy
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
