@@ -99,6 +99,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0260-single-number-iii](https://github.com/MuthuSahana/leetcode_practice/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/0672-bulb-switcher-ii) |
 ## Counting Sort
 |  |
 | ------- |
@@ -116,6 +117,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0150-evaluate-reverse-polish-notation](https://github.com/MuthuSahana/leetcode_practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/MuthuSahana/leetcode_practice/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String Matching
 |  |
@@ -146,10 +148,12 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/MuthuSahana/leetcode_practice/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/MuthuSahana/leetcode_practice/tree/master/1992-find-all-groups-of-farmland) |
 ## Z Algorithm
 |  |
