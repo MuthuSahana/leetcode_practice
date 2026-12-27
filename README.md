@@ -13,6 +13,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/MuthuSahana/leetcode_practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuthuSahana/leetcode_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3894-traffic-signal-color](https://github.com/MuthuSahana/leetcode_practice/tree/master/3894-traffic-signal-color) |
@@ -75,6 +76,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [2262-total-appeal-of-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/MuthuSahana/leetcode_practice/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -84,6 +86,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/MuthuSahana/leetcode_practice/tree/master/3842-toggle-light-bulbs) |
@@ -110,6 +113,7 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
@@ -145,6 +149,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Greedy
 |  |
 | ------- |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/MuthuSahana/leetcode_practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
