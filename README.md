@@ -207,6 +207,7 @@ journey of learning Data Structures and Algorithms in leetcode
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/MuthuSahana/leetcode_practice/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/MuthuSahana/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
