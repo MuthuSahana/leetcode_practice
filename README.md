@@ -151,6 +151,7 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/MuthuSahana/leetcode_practice/tree/master/0278-first-bad-version) |
 ## Two Pointers
 |  |
 | ------- |
@@ -225,4 +226,8 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/MuthuSahana/leetcode_practice/tree/master/0876-middle-of-the-linked-list) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/MuthuSahana/leetcode_practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
