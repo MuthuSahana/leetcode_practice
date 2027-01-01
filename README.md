@@ -156,6 +156,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0392-is-subsequence](https://github.com/MuthuSahana/leetcode_practice/tree/master/0392-is-subsequence) |
+| [0876-middle-of-the-linked-list](https://github.com/MuthuSahana/leetcode_practice/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
@@ -220,4 +221,8 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/MuthuSahana/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/MuthuSahana/leetcode_practice/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
