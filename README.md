@@ -162,6 +162,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | [0392-is-subsequence](https://github.com/MuthuSahana/leetcode_practice/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/MuthuSahana/leetcode_practice/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/MuthuSahana/leetcode_practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3983-subsequence-after-one-replacement](https://github.com/MuthuSahana/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
@@ -229,6 +230,7 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/MuthuSahana/leetcode_practice/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/MuthuSahana/leetcode_practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Interactive
 |  |
 | ------- |
