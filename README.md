@@ -7,6 +7,7 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuthuSahana/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0242-valid-anagram](https://github.com/MuthuSahana/leetcode_practice/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/MuthuSahana/leetcode_practice/tree/master/0392-is-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/MuthuSahana/leetcode_practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -74,6 +75,7 @@ journey of learning Data Structures and Algorithms in leetcode
 | ------- |
 | [0001-two-sum](https://github.com/MuthuSahana/leetcode_practice/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/MuthuSahana/leetcode_practice/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/MuthuSahana/leetcode_practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
@@ -90,6 +92,7 @@ journey of learning Data Structures and Algorithms in leetcode
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/MuthuSahana/leetcode_practice/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/MuthuSahana/leetcode_practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MuthuSahana/leetcode_practice/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/MuthuSahana/leetcode_practice/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/MuthuSahana/leetcode_practice/tree/master/1331-rank-transform-of-an-array) |
